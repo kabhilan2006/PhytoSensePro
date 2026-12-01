@@ -1,4 +1,4 @@
-const API_BASE = localStorage.getItem("phytosense_api_url") || ""; // Set to your deployed backend URL.
+let API_BASE = localStorage.getItem("phytosense_api_url") || ""; // Set to your deployed backend URL.
 const $ = (id) => document.getElementById(id);
 let plantFile = null, audioBlob = null, mediaRecorder = null, chunks = [], recordInterval = null, seconds = 0;
 
